@@ -1,0 +1,284 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARES Robotics S.A.C. | Vehículo Terrestre No Tripulado (UGV)</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@600;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="grid-bg"></div>
+
+    <!-- Barra de Navegación -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <div class="status-dot"></div>
+                <div>
+                    <h1>ARES <span>ROBOTICS</span></h1>
+                    <small>S.A.C. • TACTICAL UGV SYSTEMS</small>
+                </div>
+            </a>
+            <nav>
+                <a href="#solucion">Solución</a>
+                <a href="#arquitectura">Arquitectura</a>
+                <a href="#sectores">B2B / B2G</a>
+                <a href="#kit">Kit Integral</a>
+                <a href="#contacto" class="btn-nav">Solicitar PoC</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="pill-tag">INNOVACIÓN ROBÓTICA PERUANA • LEY N° 29783</div>
+                <h2>EL PRIMER RESCATISTA EN ENTRAR AL PELIGRO <span>DEBE SER UN ROBOT.</span></h2>
+                <p class="subtitle">
+                    Vehículo Terrestre No Tripulado (UGV 4x4) con telemetría de gases tóxicos en tiempo real, video HD y arquitectura modular para minería subterránea, defensa civil y rescate urbano.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contacto" class="btn-primary">Agendar Prueba de Concepto</a>
+                    <a href="#arquitectura" class="btn-outline">Explorar Ficha Técnica</a>
+                </div>
+                <div class="kpi-strip">
+                    <div class="kpi">
+                        <strong>-40%</strong>
+                        <span>Tiempo de evaluación</span>
+                    </div>
+                    <div class="kpi">
+                        <strong>&lt; 5s</strong>
+                        <span>Detección de gases</span>
+                    </div>
+                    <div class="kpi">
+                        <strong>-90%</strong>
+                        <span>Costo vs. importados</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="tactical-card">
+                    <div class="tc-top">
+                        <span>ID: ARES-UGV-04</span>
+                        <span class="live-badge">● TELEMETRY ACTIVE</span>
+                    </div>
+                    <div class="tc-screen">
+                        <div class="crosshair"></div>
+                        <img src="img/ares-robot.webp" alt="Prototipo UGV ARES 4x4" class="robot-photo"><div class="sensor-pills">
+                            <span>MQ-2 / MQ-7 GAS</span>
+                            <span>DHT22 TEMP</span>
+                            <span>GPS NEO-6M</span>
+                            <span>CAM HD LIVE</span>
+                        </div>
+                    </div>
+                    <div class="tc-bottom">
+                        <span>ENTRAMOS PRIMERO, CERO RIESGO HUMANO</span>
+                        <span>TRUJILLO - PE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propuesta de Valor -->
+    <section id="solucion" class="section">
+        <div class="container">
+            <div class="section-title">
+                <span>VENTAJA OPERATIVA</span>
+                <h2>Diseñado para entornos donde el humano no debe entrar</h2>
+            </div>
+            <div class="cards-3">
+                <div class="feature-card">
+                    <div class="num">01</div>
+                    <h3>Cero Exposición al Riesgo</h3>
+                    <p>Inspección remota previa en galerías mineras post-voladura y estructuras colapsadas con presencia de gases inflamables o monóxido de carbono.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="num">02</div>
+                    <h3>Mantenimiento Modular en Campo</h3>
+                    <p>A diferencia de equipos extranjeros sellados, su chasis de polímero y acrílico industrial permite reemplazar piezas dañadas en minutos durante la emergencia.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="num">03</div>
+                    <h3>Comando Dual Sincronizado</h3>
+                    <p>Operación simultánea desde el Panel Web en React (Centro de Comando) y App Móvil en Kotlin/Flutter con control tipo joystick para el brigadista.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Arquitectura Técnica -->
+    <section id="arquitectura" class="section section-dark">
+        <div class="container">
+            <div class="section-title">
+                <span>INGENIERÍA & STACK TECNOLÓGICO</span>
+                <h2>Especificaciones del Ecosistema ARES</h2>
+            </div>
+            <div class="specs-layout">
+                <div class="spec-panel">
+                    <h3>Hardware & Tracción</h3>
+                    <ul>
+                        <li><span>Procesamiento:</span> Microcontrolador ESP32 (Edge Computing)</li>
+                        <li><span>Movilidad:</span> Tracción 4x4, drivers BTS7960 y ruedas 188 mm</li>
+                        <li><span>Estructura:</span> Acrílico industrial y soportes 3D PETG/ABS</li>
+                        <li><span>Diagnóstico:</span> Pantalla OLED integrada y giroscopio MPU6050</li>
+                    </ul>
+                </div>
+                <div class="spec-panel">
+                    <h3>Sensórica Ambiental</h3>
+                    <ul>
+                        <li><span>Gases Tóxicos:</span> Sensores MQ-2 (inflamables/humo) y MQ-7 (CO)</li>
+                        <li><span>Clima Crítico:</span> Sensor digital DHT22 (temperatura y humedad)</li>
+                        <li><span>Geolocalización:</span> Módulo satelital GPS NEO-6M</li>
+                        <li><span>Búsqueda Acústica:</span> Micrófono KY-037 para detección de víctimas</li>
+                    </ul>
+                </div>
+                <div class="spec-panel">
+                    <h3>Software & Conectividad</h3>
+                    <ul>
+                        <li><span>Transmisión:</span> WiFi, enlace largo alcance LoRa y WebSockets</li>
+                        <li><span>Backend:</span> API REST en Django + Motor de reglas Spring Boot</li>
+                        <li><span>Frontend:</span> Dashboard Web React + App móvil Flutter/Kotlin</li>
+                        <li><span>Seguridad:</span> Registro histórico y alertas automáticas de umbral</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sectores -->
+    <section id="sectores" class="section">
+        <div class="container">
+            <div class="section-title">
+                <span>DESPLIEGUE COMERCIAL</span>
+                <h2>Sectores Objetivo</h2>
+            </div>
+            <div class="cards-2">
+                <div class="sector-box">
+                    <span class="sector-badge">B2B • SECTOR PRIVADO</span>
+                    <h3>Minería Subterránea e Industria</h3>
+                    <p>Dirigido a Gerencias SSOMA y Superintendencias de Mina. Optimiza los protocolos de ventilación e inspección post-voladura cumpliendo la normativa de Seguridad y Salud en el Trabajo.</p>
+                </div>
+                <div class="sector-box">
+                    <span class="sector-badge">B2G • SECTOR PÚBLICO</span>
+                    <h3>Municipalidades, Bomberos e INDECI</h3>
+                    <p>Adquisición ágil mediante contrataciones directas (menores a 8 UIT) y partidas PREVAED para fortalecer las brigadas de primera respuesta ante sismos y derrumbes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kit & Precio -->
+    <section id="kit" class="section section-dark">
+        <div class="container kit-box">
+            <div class="kit-details">
+                <span class="sector-badge">SOLUCIÓN LLAVE EN MANO</span>
+                <h2>Kit Explorador ARES Todo en Uno</h2>
+                <p>Equipamiento táctico completo listo para despliegue inmediato, con un ahorro superior al 90% frente a alternativas importadas ($35,000 - $50,000 USD).</p>
+                <div class="kit-items">
+                    <div>✓ Robot UGV ARES 4x4 ensamblado y calibrado</div>
+                    <div>✓ Maletín estanco de grado militar <strong>Pelican Case</strong></div>
+                    <div>✓ Licencia de Plataforma Web (React) y App Móvil</div>
+                    <div>✓ Kit de repuestos modulares de cambio rápido</div>
+                    <div>✓ 1 año de garantía, soporte local y capacitación</div>
+                </div>
+            </div>
+            <div class="kit-pricing">
+                <small>INVERSIÓN POR KIT COMPLETO</small>
+                <div class="amount">S/ 4,500</div>
+                <p>Puesta en marcha y capacitación operativa incluida</p>
+                <a href="#contacto" class="btn-primary full">Solicitar Cotización</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto y Registro -->
+    <section id="contacto" class="section">
+        <div class="container contact-layout">
+            <div class="contact-left">
+                <span>CONTACTO CORPORATIVO</span>
+                <h2>Agenda una Demostración en Campo (PoC)</h2>
+                <p>Realizamos simulacros operativos en tu unidad minera, municipio o compañía de bomberos para validar el rendimiento del sistema en tiempo real.</p>
+                
+                <div class="info-list">
+                    <div class="info-item">
+                        <strong>Línea Directa / WhatsApp</strong>
+                        <span>+51 930 664 136</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Centro de Operaciones</strong>
+                        <span>Trujillo, La Libertad — Perú</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Modalidades de Atención</strong>
+                        <span>Órdenes de Compra SEACE (B2G) y Contratos Corporativos (B2B)</span>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contactForm" class="clean-form">
+                <h3>Formulario de Requerimiento</h3>
+                <div class="input-group">
+                    <label for="nombre">Nombre y Cargo *</label>
+                    <input type="text" id="nombre" required placeholder="Ej. Ing. Carlos Mendoza - Jefe SSOMA">
+                </div>
+                <div class="input-group">
+                    <label for="entidad">Empresa o Institución *</label>
+                    <input type="text" id="entidad" required placeholder="Ej. Compañía Minera / Municipalidad">
+                </div>
+                <div class="row-2">
+                    <div class="input-group">
+                        <label for="sector">Sector *</label>
+                        <select id="sector" required>
+                            <option value="Minería / Industria (B2B)">Minería / Industria (B2B)</option>
+                            <option value="Municipalidad / INDECI (B2G)">Municipalidad / INDECI (B2G)</option>
+                            <option value="Cuerpo de Bomberos">Cuerpo de Bomberos</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="telefono">Teléfono de Contacto *</label>
+                        <input type="tel" id="telefono" required placeholder="Ej. 987 654 321">
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="mensaje">Detalle de solicitud (unidades o fecha de PoC)</label>
+                    <textarea id="mensaje" rows="3" placeholder="Escribe aquí tu consulta..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary full">Registrar Solicitud</button>
+                <div id="formFeedback" class="feedback-msg"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-inner">
+            <div>
+                <strong>ARES ROBOTICS S.A.C.</strong> — Proyecto de Innovación Tecnológica • Trujillo, Perú (2026)
+            </div>
+            <div>
+                Contacto directo: <a href="https://wa.me/51930664136" target="_blank">+51 930 664 136</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante único y elegante de WhatsApp -->
+    <a href="https://wa.me/51930664136?text=Hola%20ARES%20Robotics,%20deseo%20informaci%C3%B3n%20sobre%20el%20robot%20UGV." class="wa-bubble" target="_blank" aria-label="WhatsApp ARES Robotics">
+        <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor"><path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.4L3.2 28.8l6.584-1.726a12.74 12.74 0 0 0 6.22 1.61h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.332h-.004a10.61 10.61 0 0 1-5.41-1.482l-.388-.23-3.908 1.024 1.044-3.81-.252-.402a10.593 10.593 0 0 1-1.628-5.632c0-5.864 4.772-10.636 10.64-10.636 2.842 0 5.512 1.108 7.52 3.118a10.567 10.567 0 0 1 3.114 7.522c0 5.866-4.772 10.638-10.634 10.638zm5.834-7.968c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.826 1.04-1.012 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.492.14-.652.144-.144.32-.372.48-.56.16-.186.212-.32.32-.532.106-.214.052-.4-.028-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.852.4-.294.32-1.12 1.094-1.12 2.668s1.146 3.094 1.306 3.308c.16.212 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.128.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.294-.214-.614-.374z"/></svg>
+        <span>WhatsApp</span>
+    </a>
+
+    <!-- Botón discreto para exportar los registros a Excel (CSV) -->
+    <button id="exportExcelBtn" class="excel-export-btn" title="Descargar registros del formulario en Excel">
+        📊 Leads (<span id="leadCount">0</span>)
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
